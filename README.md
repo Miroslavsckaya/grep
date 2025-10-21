@@ -1,5 +1,5 @@
 # grep
-My implementation grep utility
+My implementation of the grep utility
 
 ## Options
 | No. | Options | Description |
